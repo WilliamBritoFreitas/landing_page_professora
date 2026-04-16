@@ -95,6 +95,8 @@ h1 {
 
 
 .produtos {
+  display: block;
+  width: fit-content;
   background-color: #eac036;
   text-decoration: none;
   padding: 10px;
@@ -102,3 +104,4 @@ h1 {
   color: black;
  
 }
+
